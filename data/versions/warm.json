@@ -1,0 +1,62 @@
+{
+  "id": "warm",
+  "title": "Warm Bohemian",
+  "theme": {
+    "primaryColor": "#6b3d2e",
+    "textColor": "#A8843B",
+    "accentColor": "#d4956a",
+    "fontHeading": "var(--font-pinyon-script), cursive",
+    "fontBody": "var(--font-eb-garamond), 'Times New Roman', serif",
+    "overlay": "none"
+  },
+  "background": {
+    "desktop": [
+      "/backgrounds/warm_desktop.png",
+      "/backgrounds/warm_desktop.png",
+      "/backgrounds/warm_desktop.png",
+      "/backgrounds/warm_desktop.png",
+      "/backgrounds/warm-finale.png"
+    ],
+    "desktopFit": "cover",
+    "desktopPosition": "center",
+    "backgroundColor": "#d6dfe8"
+  },
+  "stages": [
+    {
+      "heading": "The Beginning of Forever",
+      "headingSize": "4rem",
+      "subheading": "You are warmly invited for our wedding",
+      "animationPreset": "blur-to-clear",
+      "timing": { "duration": 1.2, "delay": 0 }
+    },
+    {
+      "heading": "Parvathy & Harikrishnan",
+      "headingSize": "4rem",
+      "subheading": "are getting married",
+      "animationPreset": "fade-up",
+      "timing": { "duration": 1.0, "delay": 0 }
+    },
+    {
+      "heading": "The Wedding",
+      "headingSize": "4rem",
+      "subheading": "Sunday, July o5, 2026, 10 AM",
+      "meta": ["Royal Convention Centre, Pattambi, Palakkad", ""],
+      "animationPreset": "fade-up",
+      "timing": { "duration": 0.9, "delay": 0 }
+    },
+    {
+      "heading": "Thank you for being part",
+      "headingSize": "3rem",
+      "subheading": "With Love",
+      "meta": ["Parvathy, Harikrishnan & our Families"],
+      "animationPreset": "fade-up",
+      "timing": { "duration": 1.1, "delay": 0 }
+    },
+    {
+      "overlay": "none",
+      "backgroundFit": "contain",
+      "animationPreset": "fade",
+      "timing": { "duration": 1.4, "delay": 0 }
+    }
+  ]
+}
